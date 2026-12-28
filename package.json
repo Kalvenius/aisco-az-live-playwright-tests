@@ -1,0 +1,16 @@
+{
+  "name": "aisco-az-live-playwright-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Read-only Playwright page and control checks for https://aisco.az/az/esas",
+  "scripts": {
+    "test": "playwright test",
+    "test:desktop": "playwright test --project=desktop-chromium",
+    "test:mobile": "playwright test --project=mobile-chromium",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "typescript": "~5.9.3"
+  }
+}
