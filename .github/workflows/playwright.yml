@@ -3,7 +3,7 @@ name: AISCO live-site Playwright audit
 on:
   workflow_dispatch:
   schedule:
-    - cron: '30 5 * * 1'
+    - cron: '0 7 * * *'
 
 permissions:
   contents: read
